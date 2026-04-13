@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Typography UI | Shahd Essam</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Palette: Deep Purple, Mint, & Lavender Mist */
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #e8daef 100%);
+            --primary-accent: #6c5ce7;
+            --secondary-accent: #00b894; /* Mint Green */
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --text-main: #2d3436;
+            --text-dim: #636e72;
+            
+            /* Typography Scale */
+            --font-header: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased; /* لزيادة نعومة الخط */
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-gradient);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-main);
+        }
+
+        .ui-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            max-width: 700px;
+            width: 90%;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ui-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 6px;
+            background: var(--secondary-accent);
+        }
+
+        .category-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-accent);
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        h1 {
+            font-family: var(--font-header);
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, var(--primary-accent), #a29bfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-dim);
+            margin-bottom: 30px;
+        }
+
+        .cta-container {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .btn-primary {
+            background: var(--primary-accent);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: var(--font-header);
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(108, 92, 231, 0.2);
+        }
+
+        .btn-secondary {
+            color: var(--text-main);
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.95rem;
+            border-bottom: 2px solid var(--secondary-accent);
+            padding-bottom: 2px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .ui-card { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <article class="ui-card">
+        <span class="category-tag">Typography System</span>
+        <h1>Elevate Your Digital Experience.</h1>
+        
+        <p>
+            This interface demonstrates a refined <strong>Typography pairing</strong>. 
+            We use <i>Poppins</i> for structural emphasis and <i>Inter</i> for contextual 
+            clarity, creating a seamless flow between data and design.
+        </p>
+
+        <div class="cta-container">
+            <a href="#" class="btn-primary">Get Started</a>
+            <a href="#" class="btn-secondary">View Documentation</a>
+        </div>
+    </article>
+
+</body>
+</html>
